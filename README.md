@@ -1,6 +1,6 @@
 # 🎓 Student Data Processing & Reporting System
 
-**Developed by: Pankaj Soni**
+**Developed by: SIDDHARTH MISHRA**
 
 **Python Lab Assessment 2 | CSE601**
 
@@ -392,14 +392,14 @@ Passing these tests confirms the tested functionality but does not guarantee cov
 
 ## 🎓 Academic Information
 
-| Field | Details |
-|---|---|
-| Developer | Pankaj Soni |
+| Field | Details                                           |
+|---|---------------------------------------------------|
+| Developer | SIDDHARTH MISHRA                                  |
 | Subject | Problem Solving and Advanced Programming Concepts |
-| Subject Code | CSE601 |
-| Assessment | Lab Assessment 2 |
-| Project | Student Data Processing & Reporting System |
-| Specialization | Artificial Intelligence and Machine Learning |
+| Subject Code | CSE601                                            |
+| Assessment | Lab Assessment 2                                  |
+| Project | Student Data Processing & Reporting System        |
+| Specialization | Artificial Intelligence and Machine Learning      |
 
 ---
 
@@ -417,17 +417,11 @@ All 20 implemented automated tests passed successfully.
 
 ## 👨‍💻 About the Developer
 
-**Pankaj Soni**
+**SIDDHARTH MISHRA**
 
 Interested in Python programming, artificial intelligence, machine learning, data analytics and software development.
 
-**GitHub:** [TechPankajsoni](https://github.com/TechPankajsoni)
-
----
-
-## 🔗 Repository
-
-[View Project on GitHub](https://github.com/TechPankajsoni/2601940058_LA2_python)
+**GitHub:** SIDMISHRA!(https://github.com/SIDMISHRA1)
 
 ---
 
@@ -437,7 +431,7 @@ This project was developed for academic learning and laboratory assessment purpo
 
 ---
 
-**Designed and Developed by Pankaj Soni**
+**Designed and Developed by SIDDHARTH MISHRA**
 
 **Python • NumPy • Pandas • Data Analytics • Automated Testing**
 
